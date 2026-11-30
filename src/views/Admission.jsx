@@ -1,5 +1,10 @@
 import React from "react";
 
+const toWebpSrc = (src) => {
+  if (typeof src !== "string" || !src) return src;
+  return src.replace(/\.(png|jpe?g|gif|svg|avif|bmp|tiff?)(\?.*|#.*)?$/i, ".webp$2");
+};
+
 const Admission = ({
   eyebrow,
   icon: Icon,
@@ -10,6 +15,8 @@ const Admission = ({
   text,
   navigate,
 }) => {
+  const resolvedImage = toWebpSrc(image);
+
   return (
     <main
       className={`page-hero page-hero-${tone} !mt-0 !pt-0 ${
@@ -20,7 +27,7 @@ const Admission = ({
         {/* Background */}
         <div className="absolute inset-0 -z-20">
           <img
-            src={image}
+            src={resolvedImage}
             alt=""
             className="h-full w-full object-cover object-center"
           />
@@ -34,7 +41,7 @@ const Admission = ({
           <div className="absolute inset-0 z-10 bg-gradient-to-r from-[#f6f2ea] via-[#f6f2ea]/65 to-transparent" />
 
           <img
-            src={image}
+            src={resolvedImage}
             alt=""
             className="h-full w-full object-cover object-center opacity-80"
           />
@@ -99,7 +106,7 @@ const Admission = ({
                 {/* Image */}
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <img
-                    src={image}
+                    src={resolvedImage}
                     alt=""
                     className="h-full w-full object-cover object-center"
                   />
@@ -123,7 +130,7 @@ const Admission = ({
 
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
-                    src={image}
+                    src={resolvedImage}
                     alt=""
                     className="h-full w-full object-cover object-center"
                   />
@@ -135,17 +142,16 @@ const Admission = ({
           </div>
         </div>
 
-        {/* Bottom detail */}
         {/* Bottom detail indicator */}
-<div className="container relative mx-auto mt-10 px-6 pb-10 md:px-10 lg:mt-6 lg:px-16">
-  <div className="flex items-center gap-4">
-    <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-slate-500">
-      Admissions Profile
-    </span>
+        <div className="container relative mx-auto mt-10 px-6 pb-10 md:px-10 lg:mt-6 lg:px-16">
+          <div className="flex items-center gap-4">
+            <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-slate-500">
+              Admissions Profile
+            </span>
 
-    <span className="h-px w-16 bg-slate-900/20" />
-  </div>
-</div>
+            <span className="h-px w-16 bg-slate-900/20" />
+          </div>
+        </div>
       </section>
     </main>
   );

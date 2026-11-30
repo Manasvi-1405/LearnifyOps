@@ -8,6 +8,11 @@ import {
   FileText,
 } from "lucide-react";
 
+const toWebpSrc = (src) => {
+  if (typeof src !== "string" || !src) return src;
+  return src.replace(/\.(png|jpe?g|gif|svg|avif|bmp|tiff?)(\?.*|#.*)?$/i, ".webp$2");
+};
+
 const HeroSection = ({
   eyebrow,
   icon: Icon,
@@ -25,12 +30,14 @@ const HeroSection = ({
     { icon: FileText, title: "Expert", detail: "Adviser support" },
   ];
 
+  const resolvedImage = toWebpSrc(image);
+
   return (
     <section className="relative isolate flex min-h-[580px] sm:min-h-[640px] md:min-h-[700px] lg:min-h-[calc(100svh-72px)] w-full flex-col justify-between overflow-hidden bg-[#061714] text-white">
       {/* Background Image */}
       <div
         className="absolute inset-0 -z-20 bg-cover bg-center"
-        style={{ backgroundImage: `url("${image}")` }}
+        style={{ backgroundImage: `url("${resolvedImage}")` }}
         role="img"
         aria-label={caption}
       />
@@ -43,7 +50,6 @@ const HeroSection = ({
       {/* Hero Content */}
       <div className="mx-auto flex w-full max-w-[1600px] flex-1 flex-col items-start justify-center px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-10 sm:py-14 lg:py-16">
         <div className="w-full max-w-3xl text-left">
-          
           {/* Eyebrow Pill */}
           {eyebrow && (
             <div className="mb-5 sm:mb-7 inline-flex items-center gap-2 sm:gap-3 rounded-full border border-emerald-300/40 bg-[#052b22]/85 px-3.5 sm:px-5 py-1.5 sm:py-2.5 text-xs sm:text-sm font-semibold text-emerald-100 shadow-lg backdrop-blur-md">

@@ -30,16 +30,16 @@ export const metadata = {
     title: "Doctor of Business Administration (DBA) | LearnifyOps",
     description: "Compare international DBA pathways, review your eligibility and receive personalised admissions guidance from application through enrolment.",
     type: "website",
-    images: ["/assets/dba-executive-hero.png"]
+    images: ["/assets/dba-executive-hero.webp"]
   },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
-      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
-      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" }
+      { url: "/favicon-16x16.webp", sizes: "16x16", type: "image/webp" },
+      { url: "/favicon-32x32.webp", sizes: "32x32", type: "image/webp" },
+      { url: "/favicon-96x96.webp", sizes: "96x96", type: "image/webp" }
     ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }]
+    apple: [{ url: "/apple-touch-icon.webp", sizes: "180x180" }]
   },
   manifest: "/site.webmanifest"
 };

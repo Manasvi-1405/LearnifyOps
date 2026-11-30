@@ -37,6 +37,11 @@ import { SectionIntro } from "../components/ui/Actions.jsx";
 import Admission from "./Admission.jsx";
 import Partnership from "./Partnership.jsx";
 
+const toWebpSrc = (src) => {
+  if (typeof src !== "string" || !src) return src;
+  return src.replace(/\.(png|jpe?g|gif|svg|avif|bmp|tiff?)(\?.*|#.*)?$/i, ".webp$2");
+};
+
 // =========================================================================
 // 1. PROGRAM PAGE (FULLY RESPONSIVE)
 // =========================================================================
@@ -47,7 +52,7 @@ export function ProgramPage({ navigate }) {
       <section className="relative! flex! min-h-[580px]! sm:min-h-[660px]! md:min-h-[700px]! lg:min-h-[740px]! w-full! items-center! overflow-hidden! bg-[#061714]!">
         {/* Background Image */}
         <img
-          src="/assets/reading.jpg"
+          src="/assets/reading.webp"
           alt="A research-led DBA for experienced professionals"
           className="absolute! inset-0! h-full! w-full! object-cover! object-center! sm:object-[center_38%]!"
         />
@@ -108,7 +113,7 @@ export function ProgramPage({ navigate }) {
       <OutcomesSection />
       <ResearchSection
         navigate={navigate}
-        image="/assets/dba-program-research-v2.jpg"
+        image="/assets/dba-program-research-v2.webp"
         variant="program"
       />
       <FinalCta
@@ -130,7 +135,7 @@ export function CurriculumPage({ navigate }) {
       <section className="relative! flex! min-h-[580px]! sm:min-h-[660px]! md:min-h-[700px]! w-full! items-center! overflow-hidden! bg-[#102f30]!">
         {/* Full Background Image */}
         <img
-          src="/assets/curriculam1.jpg"
+          src="/assets/curriculam1.webp"
           alt="DBA curriculum and academic research"
           className="absolute! inset-0! h-full! w-full! object-cover! object-center!"
         />
@@ -206,11 +211,11 @@ export function ExperiencePage({ navigate }) {
       <section className="relative! flex! min-h-[580px]! sm:min-h-[660px]! md:min-h-[720px]! lg:min-h-[780px]! w-full! items-center! justify-center! overflow-hidden! bg-[#102f30]! py-16! sm:py-20! px-5! sm:px-8! md:px-10!">
         {/* Background Image */}
         <img
-          src="/assets/curriculam.jpg"
+          src="/assets/curriculam.webp"
           alt="Global DBA peer network"
           onError={(e) => {
             e.currentTarget.src =
-              "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80";
+              "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80&fm=webp";
           }}
           className="absolute! inset-0! h-full! w-full! object-cover! object-[center_15%]! sm:object-[center_10%]! brightness-95!"
         />
@@ -362,11 +367,11 @@ export function AdmissionsPage({ navigate }) {
           <div className="relative! flex! w-full! items-center! justify-center! lg:justify-end! lg:col-span-5! mt-6! lg:mt-0!">
             <div className="relative! h-[320px]! xs:h-[360px]! sm:h-[420px]! md:h-[460px]! lg:h-[500px]! w-full! max-w-[360px]! sm:max-w-[420px]! overflow-hidden! rounded-2xl! sm:rounded-3xl! border! border-white/20! shadow-2xl! shadow-black/80!">
               <img
-                src="/assets/admission-hero.jpeg"
+                src="/assets/admission-hero.webp"
                 alt="Admissions Profile and Screening"
                 onError={(e) => {
                   e.currentTarget.src =
-                    "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80";
+                    "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80&fm=webp";
                 }}
                 className="h-full! w-full! object-cover! object-top! brightness-95!"
               />
@@ -396,7 +401,7 @@ export function PartnershipPage({ navigate }) {
       eyebrow="Partner Network"
       icon={Building2}
       tone="campus"
-      image="/assets/university.jpg"
+      image="/assets/university.webp"
       caption="International pathways"
       title="Compare DBA pathways before you apply."
       text="Review the available partner institutions, then speak with an adviser about eligibility, programme structure, fees, study format and application requirements."
@@ -414,11 +419,11 @@ export function ContactPage({ navigate, contactProps }) {
       <section className="relative! flex! min-h-[620px]! sm:min-h-[680px]! lg:min-h-[760px]! w-full! items-center! justify-center! overflow-hidden! bg-[#0c1a17]! py-16! sm:py-20! px-5! sm:px-8! md:px-10!">
         {/* Full Background Image */}
         <img
-          src="/assets/contact.jpg"
+          src="/assets/contact.webp"
           alt="Explore DBA admissions pathways"
           onError={(e) => {
             e.currentTarget.src =
-              "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80";
+              "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1600&q=80&fm=webp";
           }}
           className="absolute! inset-0! h-full! w-full! object-cover! object-[center_20%]! brightness-95!"
         />
@@ -525,7 +530,7 @@ export function PageHeroImmersive({ eyebrow, icon, title, text, image, caption =
   return (
     <section className="page-hero page-hero-immersive">
       <div className="page-hero-image">
-        <img src={image} alt="" className="h-full! w-full! object-cover!" />
+        <img src={toWebpSrc(image)} alt="" className="h-full! w-full! object-cover!" />
       </div>
       <div className="container page-hero-grid px-5 sm:px-8">
         <div className="page-hero-copy reveal visible">

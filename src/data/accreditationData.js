@@ -1,5 +1,3 @@
-
-
 import { logo } from "./siteContent";
 
 export const universityAccreditations = {
@@ -122,23 +120,23 @@ export const universityAccreditations = {
           {
             title: "Ministry of Education, Culture and Higher Education (Galmudug State of Somalia) - Accreditation",
             badge: "Accredited Higher Education Institution",
-            logo: "/assets/MECHE.jpeg",
+            logo: "/assets/MECHE.webp",
             description:
               "Kennedy University is accredited by the Ministry of Education, Culture, and Higher Education of the Galmudug State of Somalia as a higher education institution meeting established academic and quality standards within the Galmudug State of Somalia. This accreditation reflects that the institution operates in accordance with recognized educational frameworks and quality assurance requirements in the Galmudug State of Somalia. The Ministry expects that this accreditation may also be recognized or taken into consideration in countries maintaining diplomatic relations with the Federal Republic of Somalia. Somalia is a full member state of the United Nations (UN), and the Galmudug State is an autonomous region constituting part of Somalia."
           },
           {
             title: "Ministry of Education, Culture and Higher Education (Galmudug State of Somalia) - Degree Authorization",
             badge: "Authorized Degree Conferral",
-            logo: "/assets/MECHE.jpeg",
+            logo: "/assets/MECHE.webp",
             description:
               "Kennedy University is authorized by the Ministry of Education, Culture, and Higher Education of the Galmudug State of Somalia as a higher education institution registered to issue valid and legal degrees in the Galmudug State of Somalia. As a result, graduates of Kennedy University can obtain degrees recognized in the Galmudug State of Somalia. Somalia is a full member state of the United Nations (UN), and the Galmudug State is an autonomous region constituting part of Somalia."
           },
           {
             title: "Ministry of Education, Culture and Higher Education (Hirshabelle State of Somalia)",
             badge: "Registered Degree Granting Authority",
-            logo: "/assets/MECHE.jpeg",
+            logo: "/assets/MECHE.webp",
             description:
-              "Kennedy University is authorized by the Ministry of Education, Culture, and Higher Education of the Hirshabelle State of Somalia as a higher education institution registered to issue valid and legal degrees in the Hirshabelle State of Somalia. As a result, graduates of Kennedy University can obtain degrees recognized in the Hirshabelle State of Somalia. Somalia is a full member state of the United Nations (UN), and the Hirshabelle State is an autonomous region constituting part of Somalia."
+              "Kennedy University is authorized by the Ministry of Education, Culture and Higher Education of the Hirshabelle State of Somalia as a higher education institution registered to issue valid and legal degrees in the Hirshabelle State of Somalia. As a result, graduates of Kennedy University can obtain degrees recognized in the Hirshabelle State of Somalia. Somalia is a full member state of the United Nations (UN), and the Hirshabelle State is an autonomous region constituting part of Somalia."
           },
           {
             title: "Ministry of General Education and Instruction (S.Sudan)",
@@ -235,7 +233,6 @@ export const universityAccreditations = {
   },
 
   // ---------------- 2. BIRCHWOOD UNIVERSITY ---------------- //
- // ---------------- 2. BIRCHWOOD UNIVERSITY ---------------- //
   "birchwood university": {
     name: "Birchwood University",
     tagline: "Florida State Licensure, Global Quality Assurance & Credential Evaluation Recognition",
@@ -301,7 +298,6 @@ export const universityAccreditations = {
   },
 
   // ---------------- 3. FLORIDA COASTAL UNIVERSITY ---------------- //
- // ---------------- 3. FLORIDA COASTAL UNIVERSITY ---------------- //
   "florida coastal university": {
     name: "Florida Coastal University",
     tagline: "Florida State Licensure, International Quality Accreditations & Doctoral Delivery Framework",
@@ -387,7 +383,7 @@ export const universityAccreditations = {
           {
             title: "AACSB",
             badge: "Proud Member",
-           logo: "/assets/Aacsb.png",
+            logo: "/assets/Aacsb.webp",
             description:
               "Dunster Business School is a proud member of Association to Advance Collegiate Schools of Business (AACSB). AACSB (Association to Advance Collegiate Schools of Business) is a prestigious global accreditation body for business schools. It sets high standards for business education, ensuring institutions provide quality academic programs, impactful research, and strong faculty qualifications. AACSB accreditation is recognized worldwide and is often a mark of excellence for business schools, enhancing their reputation and credibility."
           },
@@ -408,105 +404,105 @@ export const universityAccreditations = {
           {
             title: "Arab Organization for Quality Assurance in Education (AROQA)",
             badge: "Transnational Accreditation",
-            logo: "/assets/AROQA.png",
+            logo: "/assets/AROQA.webp",
             description:
               "The Arab Organization for Quality Assurance in Education (AROQA) is an international non-profit independent association established in Belgium in July 2007 with the fundamental objective of raising the quality of education in the Arab world. Dunster Business School’s association with AROQA starts with QAHE. AROQA establishes links and works closely with international accreditation bodies to facilitate standard setting, benchmarking and the dissemination of good practice across the Arab world and internationally, coordinating with local Arab accreditation agencies concerning accreditation standards. Founded by Dr. Talal Abu-Ghazaleh, AROQA works with educational institutions, governments, and stakeholders to develop and implement quality standards, provide accreditation services, and build capacity in quality assurance."
           },
           {
             title: "AAEFL (American Association for Education and Foreign Languages)",
             badge: "Transnational Accreditation",
-            logo: "/assets/aaefl.png",
+            logo: "/assets/aaefl.webp",
             description:
               "London Business School is accredited by the American Association of EFL (AAEFL) to enhance the quality of English as a Foreign Language (EFL) education through its parent company. Dunster Business School's association with AAEFL reflects its commitment to maintaining high standards in EFL education, ensuring that its programs are recognized and respected worldwide. The American Association for Education and Foreign Languages (AAEFL) is an organization focused on promoting excellence in education and the study of foreign languages. It aims to enhance global cultural exchange and professional standards by supporting educational initiatives, certifications, and programs that foster linguistic skills, professional development, and cross-cultural understanding. Key aspects include certifications recognizing teaching and linguistic skills to enhance global employability, workshops for professional development, a global network of educators, and partnerships with universities and governments."
           },
           {
             title: "TEFL Canada",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/tefl-canada.webp",
             description:
               "LSBS (operating under the aegis of Dunster Global Education Corporation), has received the prestigious TEFL Canada accreditation through its parent company. The programs provide students with a solid foundation in teaching English as a foreign language whether they are looking to teach abroad or enhance their professional qualifications. These programs are designed for individuals who want to teach English to non-native speakers, both in Canada and internationally. TEFL certification is a key qualification for teaching English abroad or online and is recognized globally. TEFL Canada certifications are widely accepted globally, and many programs are aligned with internationally recognized bodies like TESL Canada or CELTA (Cambridge English), offering specialized training in modern online teaching methodologies."
           },
           {
             title: "AWS (Amazon Web Services)",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/aws.webp",
             description:
               "Dunster Business School receives a proud accreditation from Amazon Web Services (AWS) through its parent company. Amazon Web Services is a comprehensive and widely adopted cloud computing platform offered by Amazon. It provides a set of on-demand cloud services, such as computing power, storage, networking, machine learning, and analytics, among others, enabling businesses to scale and innovate efficiently. AWS was introduced as Amazon's cloud computing platform in 2006. AWS operates in multiple regions and availability zones across the world, ensuring high availability and low latency. The customer base of AWS ranges from startups, enterprises, and government agencies, including Netflix, NASA, Airbnb, and many others. AWS offers over 200 fully featured services and industry-recognized certifications like Cloud Practitioner, Solutions Architect, SysOps, DevOps, AI/ML, and Data Analytics."
           },
           {
             title: "HRCI (Human Resource Certification Institute)",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/hrci.webp",
             description:
               "HRCI is a globally recognized organization that provides certifications for human resource (HR) professionals. Dunster Business School’s association with HRCI through its parent company gives a cutting edge to its education in Human Resources. HRCI was established in 1976 and is headquartered in the United States. The HRCI certifications validate expertise and knowledge in HR practices, laws, and principles, demonstrating a commitment to excellence in the field. HRCI certifications are a gold standard for HR professionals, offering a pathway to career advancement and global recognition. Organizations with HRCI-certified HR teams benefit from better compliance, strategic workforce management, and improved employee satisfaction. Dunster Business School integrates core HR practices with modern business strategies to help students thrive in executive HR roles."
           },
           {
             title: "PMI (The Project Management Institute)",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/pmi.webp",
             description:
               "PMI is a globally recognized professional association for project management established in 1969. Dunster Business School’s management programs have gained accreditation from PMI through its parent company. PMI has its headquarters at Newtown Square, Pennsylvania, USA. It provides education, resources, certifications, and a strong network of project management professionals. With its mission to advance careers and organizations by promoting excellence in project management practices, PMI is a leader in the field. PMI certifications are respected worldwide across IT, construction, healthcare, and finance, utilizing the PMBOK® Guide as a comprehensive standard for project management best practices."
           },
           {
             title: "AAPC (American Academy of Professional Coders)",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/aapc.webp",
             description:
               "AAPC is a professional organization that provides certification, training, and resources for individuals in the healthcare industry, particularly in medical coding, billing, auditing, compliance, and practice management. Founded in 1988, AAPC is one of the leading organizations in its field, with over 200,000 members globally. AAPC plays a critical role in ensuring high standards in the healthcare administrative sector, empowering individuals with skills and certifications. Dunster Business School offers programs that integrate business management principles with specialized knowledge in Healthcare Management for careers in the rapidly growing healthcare sector."
           },
           {
             title: "CompTIA (Computing Technology Industry Association)",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/compTIA.webp",
             description:
               "CompTIA (The Computing Technology Industry Association) is a leading non-profit trade association that provides certifications, training, and resources for professionals in the information technology (IT) industry. Dunster Business School’s IT programs enjoy the accreditation of CompTIA through its parent company. Established in 1982, CompTIA is recognized globally for its vendor-neutral IT certifications and contributions to the development of the tech workforce. CompTIA certifications are standard hiring requirements worldwide, allowing professionals to build stackable credentials from foundational IT to advanced cybersecurity."
           },
           {
             title: "Council for Six Sigma Certification (CSSC)",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/cssc.webp",
             description:
               "The Council for Six Sigma Certification (CSSC) is a globally recognized accrediting body that provides professional certification and training standards for Six Sigma practitioners. Dunster Business School’s affiliation with CSSC promotes its aim to establish a uniform benchmark for Six Sigma methodologies, ensuring quality and consistency in training, education, and certification across industries worldwide. CSSC certifications are widely accepted and respected across global manufacturing and service industries."
           },
           {
             title: "Dun & Bradstreet",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/dun-bradstreet.webp",
             description:
               "Dun & Bradstreet is a globally recognized business analytics and data solutions company that provides insights and tools to help businesses make informed decisions. Dunster Business School's affiliation with Dun & Bradstreet through its parent company creates credibility and trust. Established in 1841, Dun & Bradstreet delivers actionable data and commercial insights that assist with risk management, business growth, and operational compliance in an evolving global market."
           },
           {
             title: "Amazon",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/amazon.webp",
             description:
               "London School of Business & Science operating under the aegis of Dunster Global Education Corporation, has an affiliation with Amazon through its parent company. Amazon, founded by Jeff Bezos in 1994, is one of the world's largest and most influential technology companies. Initially launched as an online bookstore, Amazon has grown into a global leader in e-commerce, cloud computing, artificial intelligence, and digital streaming. Headquartered in Seattle, Washington, Amazon operates across multiple industries, creating powerful technological ecosystems for developers and enterprises."
           },
           {
             title: "UKAF CB-035",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/ukaf.webp",
             description:
               "UKAF CB-035 refers to a certification body accredited by the UK Akkreditering Forum Limited (UKAF), an organization that provides accreditation for ISO certification bodies worldwide. The code CB-035 specifically identifies the certification body within the UKAF's registry. Accreditation by UKAF signifies that a certification body has demonstrated the competence and capability to provide certification services in compliance with international standards, ensuring certified organizations meet recognized quality benchmarks."
           },
           {
             title: "UKcert",
             badge: "Transnational Accreditation",
-            logo: "/assets/",
+            logo: "/assets/ukcert.webp",
             description:
               "UKcert is an independent certification body based in the United Kingdom, specializing in providing a wide range of certification services across various industries. Dunster Business School has an affiliation with UKcert along with its parent company. The primary focus of UKcert’s affiliation is on assisting businesses in achieving compliance with international standards, thereby enhancing their recognition and credibility in the global market. UKcert is committed to maintaining the highest standards of impartiality, competence, and confidentiality."
           },
           {
             title: "Zug Canton (Switzerland)",
             badge: "Swiss Licensed Higher Institution",
-            logo: "/assets/",
+            logo: "/assets/zug-canton.webp",
             description:
               "London School of Business & Science operating under the aegis of Dunster Global Education Corporation, is a licensed higher education institution in the Canton of Zug, Switzerland, with Legal License No. CHE-206.619.191. London School of Business & Science offers career-focused programs in Business Administration, Data Science, IT, Cybersecurity and languages in partnership with universities and institutions, ensuring high academic standards and professional relevance."
           },
           {
             title: "Swiss Made Education",
             badge: "Swiss Educational Quality Label",
-            logo: "/assets/",
+            logo: "/assets/swiss-made-education.webp",
             description:
               "Swiss Made Education is a prestigious label that reflects the high standards of quality, precision, and innovation associated with Switzerland’s world-class education system. As an educational provider based in Zug, Switzerland, London School of Business & Science operating under the aegis of Dunster Global Education Corporation, proudly embodies the values of Swiss education. At London School of Business & Science, the 'Swiss Made' label signifies a commitment to delivering an authentic, high-quality education rooted in Swiss values such as precision, integrity, and innovation."
           }
@@ -534,7 +530,7 @@ export const universityAccreditations = {
           {
             title: "AACSB",
             badge: "Proud Member",
-            logo: "/assets/Aacsb.png",
+            logo: "/assets/Aacsb.webp",
             description:
               "Dunster Business School is a proud member of Association to Advance Collegiate Schools of Business (AACSB). AACSB (Association to Advance Collegiate Schools of Business) is a prestigious global accreditation body for business schools. It sets high standards for business education, ensuring institutions provide quality academic programs, impactful research, and strong faculty qualifications. AACSB accreditation is recognized worldwide and is often a mark of excellence for business schools, enhancing their reputation and credibility."
           },
@@ -555,77 +551,77 @@ export const universityAccreditations = {
           {
             title: "Arab Organization for Quality Assurance in Education (AROQA)",
             badge: "Transnational Accreditation",
-            logo: "/assets/AROQA.png",
+            logo: "/assets/AROQA.webp",
             description:
               "The Arab Organization for Quality Assurance in Education (AROQA) is an international non-profit independent association established in Belgium in July 2007 with the fundamental objective of raising the quality of education in the Arab world. Dunster Business School’s association with AROQA starts with QAHE. AROQA establishes links and works closely with international accreditation bodies to facilitate standard setting, benchmarking and the dissemination of good practice across the Arab world and internationally, coordinating with local Arab accreditation agencies concerning accreditation standards. The Arab Organization for Quality Assurance in Education (AROQA) is a regional organization founded by Dr. Talal Abu-Ghazaleh to raise the level of education in the Arab world. AROQA works with educational institutions, governments, and stakeholders to develop and implement quality standards, provide accreditation services, and build capacity in quality assurance."
           },
           {
             title: "AAEFL (American Association for Education and Foreign Languages)",
             badge: "Transnational Accreditation",
-            logo: "/assets/aaefl.png",
+            logo: "/assets/aaefl.webp",
             description:
               "Dunster Business School is accredited by the American Association of EFL (AAEFL) to enhance the quality of English as a Foreign Language (EFL) education through its parent company. Dunster Business School's association with AAEFL reflects its commitment to maintaining high standards in EFL education, ensuring that its programs are recognized and respected worldwide. The American Association for Education and Foreign Languages (AAEFL) is an organization focused on promoting excellence in education and the study of foreign languages. It aims to enhance global cultural exchange and professional standards by supporting educational initiatives, certifications, and programs that foster linguistic skills, professional development, and cross-cultural understanding. Key aspects include certifications recognizing teaching and linguistic skills to enhance global employability, workshops for professional development, a global network of educators, and partnerships with universities and governments."
           },
           {
             title: "TEFL Canada",
             badge: "Transnational Accreditation",
-            logo: "/assets/tefl-1.png",
+            logo: "/assets/tefl-1.webp",
             description:
               "Dunster Business School has received the prestigious TEFL Canada accreditation through its parent company. The programs provide students with a solid foundation in teaching English as a foreign language whether they are looking to teach abroad or enhance their professional qualifications. These programs are designed for individuals who want to teach English to non-native speakers, both in Canada and internationally. TEFL certification is a key qualification for teaching English abroad or online and is recognized globally. TEFL Canada certifications are widely accepted globally, and many programs are aligned with internationally recognized bodies like TESL Canada or CELTA (Cambridge English), offering modern methodologies to become adaptable language teachers."
           },
           {
             title: "AWS (Amazon Web Services)",
             badge: "Transnational Accreditation",
-            logo: "/assets/AWS.png",
+            logo: "/assets/AWS.webp",
             description:
               "Dunster Business School receives a proud accreditation from Amazon Web Services (AWS) through its parent company. Amazon Web Services is a comprehensive and widely adopted cloud computing platform offered by Amazon. It provides a set of on-demand cloud services, such as computing power, storage, networking, machine learning, and analytics, among others, enabling businesses to scale and innovate efficiently. AWS was introduced as Amazon's cloud computing platform in 2006. AWS operates in multiple regions and availability zones across the world, ensuring high availability and low latency. The customer base of AWS ranges from startups, enterprises, and government agencies, including Netflix, NASA, Airbnb, and many others. AWS offers over 200 fully featured services and industry-recognized certifications like Cloud Practitioner, Solutions Architect, SysOps, DevOps, AI/ML, and Data Analytics."
           },
           {
             title: "HRCI (Human Resource Certification Institute)",
             badge: "Transnational Accreditation",
-            logo: "/assets/HRCI.png",
+            logo: "/assets/HRCI.webp",
             description:
               "HRCI is a globally recognized organization that provides certifications for human resource (HR) professionals. Dunster Business School’s association with HRCI through its parent company gives a cutting edge to its education in Human Resources. HRCI was established in 1976 and is headquartered in the United States. The HRCI certifications validate expertise and knowledge in HR practices, laws, and principles, demonstrating a commitment to excellence in the field. HRCI certifications are a gold standard for HR professionals, offering a pathway to career advancement and global recognition. Organizations with HRCI-certified HR teams benefit from better compliance, strategic workforce management, and improved employee satisfaction. Dunster Business School offers HR programs integrating core HR practices with modern business management strategies."
           },
           {
             title: "PMI (The Project Management Institute)",
             badge: "Transnational Accreditation",
-            logo: "/assets/PMI.png",
+            logo: "/assets/PMI.webp",
             description:
               "PMI is a globally recognized professional association for project management established in 1969. Dunster Business School’s management programs have gained accreditation from PMI through its parent company. PMI has its headquarters at Newtown Square, Pennsylvania, USA. It provides education, resources, certifications, and a strong network of project management professionals. With its mission to advance careers and organizations by promoting excellence in project management practices, PMI is a leader in the field. PMI certifications are respected worldwide across IT, construction, healthcare, and finance, combining business management expertise with practical project tools and strategies."
           },
           {
             title: "AAPC (American Academy of Professional Coders)",
             badge: "Transnational Accreditation",
-            logo: "/assets/AAPC.png",
+            logo: "/assets/AAPC.webp",
             description:
               "AAPC is a professional organization that provides certification, training, and resources for individuals in the healthcare industry, particularly in medical coding, billing, auditing, compliance, and practice management. The popular accreditation has been with Dunster Business School as it was awarded to its parent company. Founded in 1988, AAPC is one of the leading organizations in its field, with over 200,000 members globally. AAPC plays a critical role in ensuring high standards in the healthcare administrative sector, empowering individuals with certifications in growing medical domains."
           },
           {
             title: "CompTIA (Computing Technology Industry Association)",
             badge: "Transnational Accreditation",
-            logo: "/assets/COMPTIA.png",
+            logo: "/assets/COMPTIA.webp",
             description:
               "CompTIA (The Computing Technology Industry Association) is a leading non-profit trade association that provides certifications, training, and resources for professionals in the information technology (IT) industry. Dunster Business School’s IT programs enjoy the accreditation of CompTIA through its parent company. Established in 1982, CompTIA is recognized globally for its vendor-neutral IT certifications and contributions to the development of the tech workforce. CompTIA certifications validate competence in the competitive IT job market, allowing incremental skill progression from foundational to advanced technical expertise."
           },
           {
             title: "Council for Six Sigma Certification (CSSC)",
             badge: "Transnational Accreditation",
-            logo: "/assets/CSSC-Logo-Small.jpg",
+            logo: "/assets/CSSC-Logo-Small.webp",
             description:
               "The Council for Six Sigma Certification (CSSC) is a globally recognized accrediting body that provides professional certification and training standards for Six Sigma practitioners. Dunster Business School’s affiliation with CSSC promotes its aim to establish a uniform benchmark for Six Sigma methodologies, ensuring quality and consistency in training, education, and certification across industries worldwide. CSSC certifications are respected as an authoritative body by organizations seeking standardized Six Sigma quality assurance."
           },
           {
             title: "Dun & Bradstreet",
             badge: "Transnational Accreditation",
-            logo: "/assets/DUN.png",
+            logo: "/assets/DUN.webp",
             description:
               "Dun & Bradstreet is a globally recognized business analytics and data solutions company that provides insights and tools to help businesses make informed decisions. Dunster Business School's affiliation with Dun & Bradstreet through its parent company creates credibility and trust. Established in 1841, Dun & Bradstreet delivers actionable data and commercial insights that assist with risk management, business growth, and operational compliance across international trade."
           },
           {
             title: "Amazon",
             badge: "Transnational Accreditation",
-            logo: "/assets/amazon.png",
+            logo: "/assets/amazon.webp",
             description:
               "Dunster Business School has an affiliation with Amazon through its parent company. Amazon, founded by Jeff Bezos in 1994, is one of the world's largest and most influential technology companies. Initially launched as an online bookstore, Amazon has grown into a global leader in e-commerce, cloud computing, artificial intelligence, and digital streaming. Headquartered in Seattle, Washington, Amazon operates across multiple industries, creating powerful technological platforms for businesses and academic innovation."
           },
@@ -648,8 +644,7 @@ export const universityAccreditations = {
     ]
   },
 
-  // ---------------- 6. EMIT ---------------- //
-// ---------------- 6. EIMT (EMIT) ---------------- //
+  // ---------------- 6. EIMT (EMIT) ---------------- //
   "emit": {
     name: "EIMT (European Institute of Management and Technology)",
     tagline: "Transnational Business Accreditation Candidacy, European Quality Frameworks & Ministerial Alliances",

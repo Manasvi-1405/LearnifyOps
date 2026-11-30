@@ -49,7 +49,7 @@ const Doctoral = ({ navigate }) => {
       <section className="relative min-h-[560px] overflow-hidden bg-slate-950">
         <div className="absolute inset-0 z-0">
           <img
-            // src="/assets/glob.png"
+            // src="/assets/glob.webp"
             alt=""
             className="h-full w-full object-cover opacity-50"
           />
@@ -123,73 +123,72 @@ const Doctoral = ({ navigate }) => {
       </section>
 
       {/* PROGRAMMES */}
-   {/* PROGRAMMES */}
-<section className="section section-soft">
-  <div className="container">
-    <div className="section-heading">
-      <span className="eyebrow">Our pathways</span>
+      <section className="section section-soft">
+        <div className="container">
+          <div className="section-heading">
+            <span className="eyebrow">Our pathways</span>
 
-      <h2>Explore doctoral programmes</h2>
-    </div>
+            <h2>Explore doctoral programmes</h2>
+          </div>
 
-  <div className="!space-y-6">
-  {programmes.map((programme) => (
-    <article
-      key={programme.title}
-      className="rounded-[20px]  border  border-[#8fb8ad]/30  !p-7 transition-all duration-300 hover:border-[#008b70]/40 hover:shadow-[0_20px_50px_rgba(5,84,69,0.08)] md:p-8"
-    >
-      <div className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
+          <div className="!space-y-6">
+            {programmes.map((programme) => (
+              <article
+                key={programme.title}
+                className="rounded-[20px]  border  border-[#8fb8ad]/30  !p-7 transition-all duration-300 hover:border-[#008b70]/40 hover:shadow-[0_20px_50px_rgba(5,84,69,0.08)] md:p-8"
+              >
+                <div className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
 
-        {/* CONTENT */}
-        <div>
-          <span className="eyebrow">
-            {programme.university}
-          </span>
+                  {/* CONTENT */}
+                  <div>
+                    <span className="eyebrow">
+                      {programme.university}
+                    </span>
 
-          <h3>
-            {programme.title}
-          </h3>
+                    <h3>
+                      {programme.title}
+                    </h3>
 
-          <p>
-            {programme.description}
-          </p>
+                    <p>
+                      {programme.description}
+                    </p>
 
-          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
-            <div className="flex items-center gap-2 text-sm">
-              <CalendarDays size={16} />
-              {programme.duration}
-            </div>
+                    <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                      <div className="flex items-center gap-2 text-sm">
+                        <CalendarDays size={16} />
+                        {programme.duration}
+                      </div>
 
-            <div className="flex items-center gap-2 text-sm">
-              <Users size={16} />
-              {programme.mode}
-            </div>
+                      <div className="flex items-center gap-2 text-sm">
+                        <Users size={16} />
+                        {programme.mode}
+                      </div>
 
-            <div className="flex items-center gap-2 text-sm">
-              <MapPin size={16} />
-              {programme.location}
-            </div>
+                      <div className="flex items-center gap-2 text-sm">
+                        <MapPin size={16} />
+                        {programme.location}
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* CTA */}
+                  <div className="lg:justify-self-end">
+                    <button
+                      type="button"
+                      onClick={() => navigate("/partnership")}
+                      className="btn btn-primary"
+                    >
+                      Explore programme
+                      <ArrowRight size={17} />
+                    </button>
+                  </div>
+
+                </div>
+              </article>
+            ))}
           </div>
         </div>
-
-        {/* CTA */}
-        <div className="lg:justify-self-end">
-          <button
-            type="button"
-            onClick={() => navigate("/partnership")}
-            className="btn btn-primary"
-          >
-            Explore programme
-            <ArrowRight size={17} />
-          </button>
-        </div>
-
-      </div>
-    </article>
-  ))}
-</div>
-  </div>
-</section>
+      </section>
 
       {/* WHY LEARNIFYOPS */}
       <section className="section section-white">
@@ -255,36 +254,35 @@ const Doctoral = ({ navigate }) => {
       </section>
 
       {/* CTA */}
-   {/* CTA */}
-<section className="final-cta">
-  <div className="container">
-    <div className="final-cta-inner">
-      <div>
-        <span className="eyebrow">
-          Start with a conversation
-        </span>
+      <section className="final-cta">
+        <div className="container">
+          <div className="final-cta-inner">
+            <div>
+              <span className="eyebrow">
+                Start with a conversation
+              </span>
 
-        <h2>
-          Not sure which doctoral pathway is right for you?
-        </h2>
+              <h2>
+                Not sure which doctoral pathway is right for you?
+              </h2>
 
-        <p>
-          Talk to our team about your experience, professional goals and
-          research ambitions before selecting your pathway.
-        </p>
-      </div>
+              <p>
+                Talk to our team about your experience, professional goals and
+                research ambitions before selecting your pathway.
+              </p>
+            </div>
 
-      <button
-        type="button"
-        onClick={() => navigate("/contact")}
-        className="btn !border !border-white btn-primary"
-      >
-        Book consultation
-        <ArrowRight size={17} />
-      </button>
-    </div>
-  </div>
-</section>
+            <button
+              type="button"
+              onClick={() => navigate("/contact")}
+              className="btn !border !border-white btn-primary"
+            >
+              Book consultation
+              <ArrowRight size={17} />
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
   );
 };

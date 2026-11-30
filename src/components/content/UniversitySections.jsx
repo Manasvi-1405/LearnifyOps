@@ -27,6 +27,12 @@ import PageHero from "./PageHero.jsx";
 import { DownloadButton, PrimaryButton } from "../ui/Actions.jsx";
 import HeroSection from "./HeroSection.jsx";
 import { universityAccreditations } from "../../data/accreditationData.js";
+
+const toWebpSrc = (src) => {
+  if (typeof src !== "string" || !src) return src;
+  return src.replace(/\.(png|jpe?g|gif|svg|avif|bmp|tiff?)(\?.*|#.*)?$/i, ".webp$2");
+};
+
 // ---------------- COMPLETE ACCREDITATION & RECOGNITION DATABASE ---------------- //
 const ALL_ACCREDITATION_DATA = {
   "kennedy university": {
@@ -203,11 +209,11 @@ const ALL_ACCREDITATION_DATA = {
 };
 
 const UNIVERSITY_IMAGES = {
-  "kennedy university": "/assets/KU.avif",
-  "birchwood university": "/assets/BU.jpg",
-  "florida coastal university": "/assets/FCU.jpg",
-  "london school of business and science": "/assets/LSBS.jpeg",
-  "dunster business school": "/assets/DBS.jpeg",
+  "kennedy university": "/assets/KU.webp",
+  "birchwood university": "/assets/BU.webp",
+  "florida coastal university": "/assets/FCU.webp",
+  "london school of business and science": "/assets/LSBS.webp",
+  "dunster business school": "/assets/DBS.webp",
   "emit": "/assets/EMIT.webp",
 };
 
@@ -219,7 +225,7 @@ export function UniversitiesSection({ navigate }) {
       name: "Kennedy University",
       type: "Partner University",
       location: "USA",
-      image: "/assets/KU.avif",
+      image: "/assets/KU.webp",
       description: "A DBA pathway for experienced professionals seeking to connect applied business research with strategy, governance and leadership practice within a flexible study structure.",
       focus: "Strategy, Governance & Applied Research",
       duration: "24–48 Months",
@@ -230,7 +236,7 @@ export function UniversitiesSection({ navigate }) {
       name: "Birchwood University",
       type: "Partner University",
       location: "USA / International",
-      image: "/assets/BU.jpg",
+      image: "/assets/BU.webp",
       description: "A DBA pathway for experienced professionals interested in applied research across entrepreneurship, organisational change, innovation and practical business model development.",
       focus: "Innovation & Business Transformation",
       duration: "24–48 Months",
@@ -241,7 +247,7 @@ export function UniversitiesSection({ navigate }) {
       name: "Florida Coastal University",
       type: "Partner University",
       location: "USA",
-      image: "/assets/FCU.jpg",
+      image: "/assets/FCU.webp",
       description: "A DBA pathway for experienced professionals exploring applied research in global business, operational performance, leadership practice and evidence-based decision-making.",
       focus: "Global Business & Leadership Practice",
       duration: "24–48 Months",
@@ -252,7 +258,7 @@ export function UniversitiesSection({ navigate }) {
       name: "London School of Business and Science",
       type: "Partner Institution",
       location: "United Kingdom",
-      image: "/assets/LSBS.jpeg",
+      image: "/assets/LSBS.webp",
       description: "A DBA pathway for working professionals comparing applied business research in leadership, consulting, strategy and organisational performance within a flexible study format.",
       focus: "Applied Leadership & Business Strategy",
       duration: "24–48 Months",
@@ -263,7 +269,7 @@ export function UniversitiesSection({ navigate }) {
       name: "Dunster Business School",
       type: "Partner Institution",
       location: "International",
-      image: "/assets/DBS.jpeg",
+      image: "/assets/DBS.webp",
       description: "A DBA pathway for senior professionals interested in international business, leadership practice and structured research focused on practical management questions.",
       focus: "International Business & Executive Leadership",
       duration: "24–48 Months",
@@ -330,7 +336,7 @@ export function UniversitiesSection({ navigate }) {
               <div>
                 <div className="relative! h-[210px]! w-full! overflow-hidden! bg-slate-900!">
                   <img
-                    src={uni.image}
+                    src={toWebpSrc(uni.image)}
                     alt={uni.name}
                     className="h-full! w-full! object-cover! object-center! transition-transform! duration-700! group-hover:scale-110!"
                   />
@@ -420,7 +426,7 @@ function AccreditationCard({ item }) {
           <div className="flex! h-14! w-14! sm:h-16! sm:w-16! shrink-0! items-center! justify-center! rounded-2xl! bg-slate-50! border! border-slate-200/80! p-2! shadow-xs! group-hover/card:border-[#ea9b3e]/50! group-hover/card:bg-amber-50/40! transition-colors! duration-300!">
             {item.logo ? (
               <img
-                src={item.logo}
+                src={toWebpSrc(item.logo)}
                 alt={`${item.title} logo`}
                 className="h-full! w-full! object-contain! transition-transform! duration-300! group-hover/card:scale-105!"
               />
@@ -646,10 +652,11 @@ export function UniversityDetailPage({
   if (!university) return null;
 
   const uniKey = university.name?.toLowerCase().trim() || "";
-  const dynamicCampusImage =
+  const dynamicCampusImage = toWebpSrc(
     university.image ||
-    UNIVERSITY_IMAGES[uniKey] ||
-    "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80";
+      UNIVERSITY_IMAGES[uniKey] ||
+      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80&fm=webp"
+  );
 
   const handleNavigate = (path) => {
     if (navigate) navigate(path);

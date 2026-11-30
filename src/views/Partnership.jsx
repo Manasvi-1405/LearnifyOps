@@ -89,7 +89,7 @@ function PartnershipHero() {
 
                 <div className="relative overflow-hidden">
                   <img
-                    src="/assets/university.jpg"
+                    src="/assets/university.webp"
                     alt="University campus"
                     className="h-full w-full object-cover object-center"
                   />
@@ -112,7 +112,7 @@ function PartnershipHero() {
 
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
-                    src="/assets/university.jpg"
+                    src="/assets/university.webp"
                     alt="University campus"
                     className="h-full w-full object-cover object-center"
                   />

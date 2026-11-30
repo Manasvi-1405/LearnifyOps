@@ -1,6 +1,11 @@
 import React from "react";
 import { Eyebrow } from "../ui/Actions.jsx";
 
+const toWebpSrc = (src) => {
+  if (typeof src !== "string" || !src) return src;
+  return src.replace(/\.(png|jpe?g|gif|svg|avif|bmp|tiff?)(\?.*|#.*)?$/i, ".webp$2");
+};
+
 export default function PageHero({
   eyebrow,
   icon,
@@ -10,6 +15,8 @@ export default function PageHero({
   tone = "midnight",
   caption = "Global DBA pathway",
 }) {
+  const resolvedImage = toWebpSrc(image);
+
   return (
     <section
       className={`relative flex min-h-[520px] sm:min-h-[580px] md:min-h-[640px] lg:min-h-[calc(100vh-80px)] w-full items-center overflow-hidden page-hero-${tone}`}
@@ -17,12 +24,12 @@ export default function PageHero({
       {/* Full Background Image */}
       <div className="absolute inset-0 h-full w-full">
         <img
-          src={image}
+          src={resolvedImage}
           alt=""
           className="h-full w-full object-cover object-center"
           onError={(e) => {
             e.currentTarget.src =
-              "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80";
+              "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80&fm=webp";
           }}
         />
 

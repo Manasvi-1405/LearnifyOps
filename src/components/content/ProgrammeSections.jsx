@@ -27,7 +27,7 @@ export function ProgramFacts() {
       id: "01",
       label: "Qualification",
       value: "Doctor of Business Administration (DBA)",
-      image: "/assets/dba1.jpg",
+      image: "/assets/dba1.webp",
       imageAlt: "University graduation ceremony",
       colorHex: "#0d9488", // teal-600
       badge: "bg-teal-50 text-teal-800",
@@ -37,7 +37,7 @@ export function ProgramFacts() {
       id: "02",
       label: "Scholarly Approach",
       value: "Applied, research-driven business models",
-      image: "/assets/scholorship.jpg",
+      image: "/assets/scholorship.webp",
       imageAlt: "Business research materials and notes",
       colorHex: "#2563eb", // blue-600
       badge: "bg-blue-50 text-blue-800",
@@ -47,7 +47,7 @@ export function ProgramFacts() {
       id: "03",
       label: "Candidate Profile",
       value: "Directors, consultants, and active founders",
-      image: "/assets/candidate profile.jpg",
+      image: "/assets/candidate profile.webp",
       imageAlt: "Professionals collaborating in a meeting",
       colorHex: "#7c3aed", // violet-600
       badge: "bg-violet-50 text-violet-800",
@@ -57,7 +57,7 @@ export function ProgramFacts() {
       id: "04",
       label: "Admissions Pipeline",
       value: "Transparent university matchmaking",
-      image: "/assets/admission1.jpg",
+      image: "/assets/admission1.webp",
       imageAlt: "University campus and academic buildings",
       colorHex: "#d97706", // amber-600
       badge: "bg-amber-50 text-amber-800",
@@ -354,12 +354,12 @@ export function TechnologyServicesSection({ navigate }) {
 
 export function ValueSection() {
   const valueImages = [
-    "/assets/01.jpg",
-    "/assets/02.jpg",
-    "/assets/03.jpg",
-    "/assets/04.jpg",
-    "/assets/05.jpg",
-    "/assets/06.jpg",
+    "/assets/01.webp",
+    "/assets/02.webp",
+    "/assets/03.webp",
+    "/assets/04.webp",
+    "/assets/05.webp",
+    "/assets/06.webp",
   ];
 
   return (
@@ -524,7 +524,7 @@ export function ValueSection() {
   );
 }
 
-export function ResearchSection({ navigate, image = "/assets/degree-fly.jpeg", variant = "home" }) {
+export function ResearchSection({ navigate, image = "/assets/degree-fly.webp", variant = "home" }) {
   return (
     <section className={`section research-section research-${variant} px-5 sm:px-8`}>
       <div className="container split-layout">
@@ -606,28 +606,28 @@ export function JourneySection({ navigate }) {
       title: "Eligibility Review",
       verticalTitle: "Why Learn With Us?",
       text: "Review your academic background, professional leadership credentials, and doctoral research readiness with an advisor.",
-      image: "/assets/eligibility.jpg",
+      image: "/assets/eligibility.webp",
       tint: "tint-purple",
     },
     {
       title: "Career Paths",
       verticalTitle: "Career Paths",
       text: "Compare international DBA pathways, accreditations, and executive study formats tailored to your career goals.",
-      image: "/assets/careerpath.jpg",
+      image: "/assets/careerpath.webp",
       tint: "tint-teal",
     },
     {
       title: "Courses",
       verticalTitle: "Courses",
       text: "Understand the curriculum, dissertation milestones, academic support, and flexible study commitments.",
-      image: "/assets/cources.jpg",
+      image: "/assets/cources.webp",
       tint: "tint-orange",
     },
     {
       title: "Student Support",
       verticalTitle: "Student Support",
       text: "Receive personalized 1-on-1 advisor guidance from profile documentation through graduation and research defense.",
-      image: "/assets/studentsupport.jpg",
+      image: "/assets/studentsupport.webp",
       tint: "tint-yellow",
     },
   ];

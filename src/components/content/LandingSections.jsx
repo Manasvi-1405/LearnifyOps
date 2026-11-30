@@ -81,12 +81,12 @@ export function HomeHero({ navigate }) {
               {/* Outer Framed Visual */}
               <div className="relative aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-slate-900/10">
                 <img
-                  src="/assets/dba-home-hero-v2.jpg"
+                  src="/assets/dba-home-hero-v2.webp"
                   alt="International executives participating in a strategic DBA roundtable"
                   className="h-full w-full object-cover object-center"
                   onError={(e) => {
                     e.currentTarget.src =
-                      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80";
+                      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80&fm=webp";
                   }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

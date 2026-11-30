@@ -2,15 +2,22 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, ChevronRight, Menu, Search, X, MessageCircle } from "lucide-react";
 import Link from "../navigation/Link.jsx";
 
+const toWebpSrc = (src) => {
+  if (typeof src !== "string" || !src) return src;
+  return src.replace(/\.(png|jpe?g|gif|svg|avif|bmp|tiff?)(\?.*|#.*)?$/i, ".webp$2");
+};
+
 function BrandLogo({ logo, variant = "full" }) {
+  const resolvedLogo = toWebpSrc(logo);
+
   if (variant === "navigation") {
     return (
       <span className="brand-mark">
-        <img src={logo} alt="LearnifyOps" />
+        <img src={resolvedLogo} alt="LearnifyOps" />
       </span>
     );
   }
-  return <img className="brand-logo" src={logo} alt="LearnifyOps" />;
+  return <img className="brand-logo" src={resolvedLogo} alt="LearnifyOps" />;
 }
 
 function MegaMenu({ id, menu, navigate, open, onNavigate }) {

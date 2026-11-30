@@ -7,10 +7,7 @@ import {
   Target
 } from "lucide-react";
 
-
-
-
-export const logo = "/assets/learnify-logo.jpg";
+export const logo = "/assets/learnify-logo.webp";
 export const britInstituteUrl = "https://britinstitute.uk/";
 export const dbaBrochureUrl = "/assets/learnifyops-dba-brochure.pdf";
 export const dbaCurriculumUrl = "/assets/learnifyops-dba-curriculum-overview.pdf";
@@ -414,7 +411,7 @@ export const megaMenus = [
       eyebrow: "PROFESSIONAL LEARNING",
       title: "Build practical skills for the work ahead.",
       text: "Explore career-focused certifications, mentorship and placement support through Brit Institute.",
-      // image: "/assets/youth-empowerment.png",
+      // image: "/assets/youth-empowerment.webp",
       to: "/contact"
     }
   },
@@ -428,7 +425,7 @@ export const megaMenus = [
       eyebrow: "BUILD WITH LEARNIFYOPS",
       title: "Technology designed around real operating needs.",
       text: "From AI automation to custom software, build a clearer and more capable workflow.",
-      // image: "/assets/global-ai-hero.png",
+      // image: "/assets/global-ai-hero.webp",
       to: "/contact"
     }
   }
@@ -691,7 +688,7 @@ export const servicesData = [
     category: "CERTIFICATION PROGRAMS",
     title: "Advanced Skill Certifications",
     shortDesc: "Industry-ready skills for modern careers.",
-    heroImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop&q=80&fm=webp",
     badge: "Accredited Program",
     overview: "Equip yourself with high-demand practical competencies through project-driven industry certifications designed with modern market standards.",
     features: [
@@ -706,7 +703,7 @@ export const servicesData = [
     category: "CERTIFICATION PROGRAMS",
     title: "Dedicated Placement Assistance",
     shortDesc: "Mock interviews, guidance and role matching.",
-    heroImage: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&auto=format&fit=crop&q=80&fm=webp",
     badge: "Placement Support",
     overview: "Get direct interview opportunities with hiring partners, personalized salary negotiation strategies, and dedicated guidance till you land your offer.",
     features: [
@@ -721,7 +718,7 @@ export const servicesData = [
     category: "CERTIFICATION PROGRAMS",
     title: "1-on-1 Executive Mentorship",
     shortDesc: "Personal guidance from experienced mentors.",
-    heroImage: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&auto=format&fit=crop&q=80&fm=webp",
     badge: "Personalized Coaching",
     overview: "Connect directly with directors, engineering leaders, and industry veterans who will guide your professional trajectory step by step.",
     features: [
@@ -738,7 +735,7 @@ export const servicesData = [
     category: "CAREER ARCHITECTURE",
     title: "Executive CV & LinkedIn Optimization",
     shortDesc: "Strengthen your executive CV and LinkedIn profile.",
-    heroImage: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&auto=format&fit=crop&q=80&fm=webp",
     badge: "Profile Branding",
     overview: "Transform your resume and LinkedIn into powerful recruitment magnets built for Applicant Tracking Systems (ATS) and executive search recruiters.",
     features: [
@@ -753,7 +750,7 @@ export const servicesData = [
     category: "CAREER ARCHITECTURE",
     title: "Free Access to Career Automation Suite",
     shortDesc: "Career tools for applications and outreach.",
-    heroImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80&fm=webp",
     badge: "Exclusive Software",
     overview: "Accelerate your outreach with automated application tracking, smart recruiter follow-ups, and AI-assisted cover letter generators.",
     features: [
@@ -768,7 +765,7 @@ export const servicesData = [
     category: "CAREER ARCHITECTURE",
     title: "End-to-End Career Acceleration",
     shortDesc: "Support from enrolment through placement.",
-    heroImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format&fit=crop&q=80",
+    heroImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format&fit=crop&q=80&fm=webp",
     badge: "Full Program",
     overview: "An all-inclusive program covering upskilling, portfolio architecture, network access, and continuous career coaching to achieve rapid promotions.",
     features: [
@@ -779,7 +776,3 @@ export const servicesData = [
     ]
   }
 ];
-
-// ServiceDetail.jsx
-
-
