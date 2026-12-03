@@ -1,4 +1,6 @@
 import "../src/styles.css";
+import "../src/styles.css";
+import ChristmasTheme from "../src/components/festive/ChristmasTheme";
 
 const organisation = {
   "@context": "https://schema.org",
@@ -56,7 +58,10 @@ export default function RootLayout({ children }) {
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organisation) }} />
       </head>
-      <body>{children}</body>
+     <body>
+  {children}
+  <ChristmasTheme />
+</body>
     </html>
   );
 }
