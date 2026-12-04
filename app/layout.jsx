@@ -1,5 +1,4 @@
 import "../src/styles.css";
-import "../src/styles.css";
 import ChristmasTheme from "../src/components/festive/ChristmasTheme";
 
 const organisation = {

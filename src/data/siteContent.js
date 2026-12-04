@@ -18,6 +18,8 @@ export const navItems = [
   ["Curriculum", "/curriculum"],
   ["Experience", "/experience"],
   ["Admissions", "/admissions"],
+  ["For Businesses", "/business"],
+  ["Tools & Services", "/tools-services"],
   ["Universities", "/partnership"],
   ["Contact", "/contact"],
   ["Doctoral", "/doctoral"],
@@ -392,7 +394,7 @@ export const megaMenus = [
     type: "doctoral",
     to:"/doctoral",
     tabs: doctoralMenuTabs,
-    footer: "DBA pages open directly; other routes begin with a profile discussion.",
+    footer: "",
     cta: { label: "Schedule Profile Discussion", to: "/contact" },
     feature: {
       eyebrow: "INTERNATIONAL PATHWAYS",
@@ -420,13 +422,13 @@ export const megaMenus = [
     label: "Tools & Services",
     columns: toolsServicesMenuColumns,
     footer: "Our tools support the LearnifyOps student ecosystem, while our services help outside businesses build software, automation and growth systems.",
-    cta: { label: "Discuss with Team", to: "/contact" },
+   cta: { label: "Discuss with Team", to: "/tools-services" },
     feature: {
       eyebrow: "BUILD WITH LEARNIFYOPS",
       title: "Technology designed around real operating needs.",
       text: "From AI automation to custom software, build a clearer and more capable workflow.",
       // image: "/assets/global-ai-hero.webp",
-      to: "/contact"
+     to: "/tools-services"
     }
   }
 ];

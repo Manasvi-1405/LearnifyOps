@@ -390,7 +390,7 @@ const megaMenus = [
     label: "Doctoral",
     type: "doctoral",
     tabs: doctoralMenuTabs,
-    footer: "DBA pages open directly; other routes begin with a profile discussion.",
+    footer: "",
     cta: { label: "Schedule Profile Discussion", to: "/contact" }
   },
   {

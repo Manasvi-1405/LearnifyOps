@@ -15,5 +15,7 @@ export const pageDescriptions = {
   "/universities/florida-coastal-university": "Explore the Florida Coastal University DBA pathway in global business, operational performance and leadership practice, with curriculum and entry information.",
   "/universities/london-school-of-business-and-science": "Review the London School of Business and Science DBA pathway in applied leadership, consulting and strategy, with entry guidance and research project details.",
   "/universities/dunster-business-school": "Explore the Dunster Business School DBA pathway in international business and executive leadership, with management research, entry and study format details.",
-  "/universities/emit": "Review the EMIT DBA pathway in technology management, digital transformation, AI automation and enterprise systems, including curriculum and entry guidance."
-};
+  "/universities/emit": "Review the EMIT DBA pathway in technology management, digital transformation, AI automation and enterprise systems, including curriculum and entry guidance.",
+"/business": "Connect your organisation with LearnifyOps through enterprise academic alliances, executive doctoral pathways, university collaboration, applied research and AI-led innovation.",
+  "/tools-services": "Explore LearnifyOps technology solutions including AI automation, enterprise LMS, custom software development, SaaS products, CRM and digital transformation services.",
+}

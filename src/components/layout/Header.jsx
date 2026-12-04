@@ -579,16 +579,16 @@ export default function Header({ path, navigate, megaMenus = [], logo }) {
               <ArrowRight size={16} className="mobile-nav-arrow" aria-hidden="true" />
             </Link>
 
-            <Link
-              to="/admissions"
-              navigate={navigate}
-              className={`pill-nav-link ${path === "/admissions" ? "active" : ""}`}
-              onMouseEnter={() => previewMega(null)}
-              onNavigate={closeMenus}
-            >
-              <span>For Businesses</span>
-              <ArrowRight size={16} className="mobile-nav-arrow" aria-hidden="true" />
-            </Link>
+         <Link
+  to="/business"
+  navigate={navigate}
+  className={`pill-nav-link ${path === "/business" ? "active" : ""}`}
+  onMouseEnter={() => previewMega(null)}
+  onNavigate={closeMenus}
+>
+  <span>For Businesses</span>
+  <ArrowRight size={16} className="mobile-nav-arrow" aria-hidden="true" />
+</Link>
 
             <Link
               to="/contact"
