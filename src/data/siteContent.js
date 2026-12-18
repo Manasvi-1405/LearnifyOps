@@ -31,6 +31,7 @@ export const partnerUniversities = [
     initials: "KU",
     name: "Kennedy University",
     slug: "kennedy-university",
+    brochureUrl: "/assets/brochures/kennedy-university-dba.pdf",
     type: "Partner University",
     country: "USA",
     programTitle: "Kennedy University DBA",

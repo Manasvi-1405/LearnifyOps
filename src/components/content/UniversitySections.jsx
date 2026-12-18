@@ -644,8 +644,8 @@ function DedicatedAccreditationView({ university, onBack, onConsult }) {
 export function UniversityDetailPage({
   navigate,
   university,
-  dbaBrochureUrl = "#",
-  dbaCurriculumUrl = "#"
+  dbaBrochureUrl = university?.brochureUrl ?? "#",
+  dbaCurriculumUrl: curriculumUrl = dbaCurriculumUrl
 }) {
   const [showFullAccreditation, setShowFullAccreditation] = useState(false);
 
@@ -1003,14 +1003,16 @@ export function UniversityDetailPage({
                   <span>Brochure</span>
                 </a>
 
-                <a
-                  href={dbaCurriculumUrl}
-                  download
-                  className="inline-flex! items-center! gap-2! px-5! py-3! rounded-xl! bg-white! hover:bg-slate-50! border! border-slate-300/80! text-xs! sm:text-sm! font-semibold! text-slate-800! shadow-xs! transition-all! cursor-pointer!"
-                >
-                  <BookOpen size={16} className="text-[#ea9b3e]!" />
-                  <span>Curriculum</span>
-                </a>
+                {university.slug !== "kennedy-university" && (
+                  <a
+                    href={curriculumUrl}
+                    download
+                    className="inline-flex! items-center! gap-2! px-5! py-3! rounded-xl! bg-white! hover:bg-slate-50! border! border-slate-300/80! text-xs! sm:text-sm! font-semibold! text-slate-800! shadow-xs! transition-all! cursor-pointer!"
+                  >
+                    <BookOpen size={16} className="text-[#ea9b3e]!" />
+                    <span>Curriculum</span>
+                  </a>
+                )}
 
                 <button
                   type="button"
